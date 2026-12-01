@@ -1,5 +1,8 @@
 # in more ways than one
 
+# so yeah I did all of the setting up 
+# but everything was edited by AI to the point where its pretty much not my code anymore. 
+
 import json
 import math
 import random

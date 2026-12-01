@@ -16,6 +16,16 @@ const LEARNING_RATE3 = 0.00000000000005;
 // 0.0075 - 4 mins, 42 secs, 24.247 avg error
 // 0.01 - 3 mins, 23 secs, 24.356 avg error sacrifice ~3 mins training for 1.15 points of accuracy?
 // high I think is 0.1 - 2 min, 51 secs, 23.577 avg error, probs bc more errors offset than 0.01.
+// so im doing this like 2 years later, but I had no hidden layers so time to add them!
+
+let inputToLayer1 = [];
+let layer1ToLayer2 = [];
+let layer2ToOutput = [];
+let layer1additions = [];
+let layer2additions = [];
+
+
+
 const DONE_THRESH = 0.005;
 const DONE_THRESH_CORAL = 0.005;
 const matchStats = [];

@@ -2,6 +2,8 @@ import json
 import os
 import requests
 
+# this was all AI with prompts by me ofc 
+
 API_KEY = os.getenv("TBA_API_KEY")
 if not API_KEY:
     raise SystemExit("Missing TBA_API_KEY. Set it to your The Blue Alliance API key and run again.")

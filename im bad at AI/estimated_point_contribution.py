@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+# again mostly AI but like it does what I want it to do so idk
+
 YEAR = 2026
 LEAKY_RELU_SLOPE = 0.1
 FEATURE_SCALE = 500.0
